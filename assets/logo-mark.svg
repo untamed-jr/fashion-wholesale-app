@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Fashion Wholesale App mark">
+<rect width="128" height="128" rx="28" fill="#17132B"/>
+<path d="M64 20 L96 44 V100 a10 10 0 0 1 -10 10 H42 a10 10 0 0 1 -10 -10 V44 Z" fill="#F6F1E9"/>
+<circle cx="64" cy="43" r="6" fill="#17132B"/>
+<rect x="43" y="62" width="42" height="22" rx="11" fill="#6D4AFF"/>
+<circle cx="74" cy="73" r="8" fill="#FFFFFF"/>
+<rect x="46" y="92" width="36" height="6" rx="3" fill="#17132B" opacity="0.25"/>
+</svg>

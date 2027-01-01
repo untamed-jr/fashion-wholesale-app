@@ -12,13 +12,15 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/status-in%20development-F59E0B?style=flat-square" alt="Status: in development">
-  <img src="https://img.shields.io/badge/stage-workflow%20validation-6D4AFF?style=flat-square" alt="Stage: workflow validation">
+  <img src="https://img.shields.io/badge/stage-phase%201%20planning-6D4AFF?style=flat-square" alt="Stage: phase 1 planning">
   <img src="https://img.shields.io/badge/modes-wholesale%20%7C%20retail-17132B?style=flat-square" alt="Modes: wholesale and retail">
   <img src="https://img.shields.io/github/last-commit/untamed-jr/fashion-wholesale-app?style=flat-square" alt="Last commit">
 </p>
 
 <p align="center">
   <a href="#overview">Overview</a> ·
+  <a href="#first-phase-ai-warehouse-assistant-and-inventory">First phase</a> ·
+  <a href="#platforms-and-devices">Platforms</a> ·
   <a href="#planned-modules">Modules</a> ·
   <a href="#one-shared-inventory">Inventory</a> ·
   <a href="#roadmap">Roadmap</a> ·
@@ -35,6 +37,26 @@
 Fashion businesses often split their work across separate tools for buyers, orders, stock, stores and sales channels. This project aims to bring that work into one system for wholesalers, fashion brands, manufacturers and retailers, with a switch between **Wholesale** and **Retail** modes.
 
 The goal is to reduce manual work and help businesses sell more.
+
+## First phase: AI warehouse assistant and inventory
+
+Work starts with the warehouse. The goal is to walk in with an iPhone, talk to the assistant, and leave with a complete digital inventory.
+
+- **Hands-free first.** You speak naturally while you work, as if walking the floor with a knowledgeable colleague, not filling in a form.
+- **Asks for what is missing.** The assistant follows up on details such as size, color, quantity or location.
+- **Confirms before moving on.** Each entry is confirmed by voice before the next product.
+- **Captures as you go.** Garment photos and barcode scans build the product catalog during the same walkthrough.
+- **Counts offline.** Counting keeps working without a connection and syncs later.
+- **Handles real fashion stock.** Single pieces, size runs, prepacks, color variants and one-of-a-kind items.
+
+## Platforms and devices
+
+| Platform | Plan |
+| --- | --- |
+| **Mobile app** | The main tool for the warehouse, trade shows and live selling. iPhone first, with Android kept in mind from the start |
+| **Web dashboard** | Runs in the browser, including on Mac and Windows computers |
+| **Foldable phones** | Layouts and features that make use of fold positions |
+| **Installed Mac and Windows apps** | Optional, in a later phase, if they stay simple to build and maintain |
 
 ## Planned modules
 
@@ -76,14 +98,13 @@ flowchart LR
 ## Roadmap
 
 - [x] Interactive prototype
-- [ ] Validate the core workflows
-- [ ] Shared inventory and synchronization
-- [ ] AI features
-- [ ] Video appointments
-- [ ] Payments
-- [ ] Platform integrations
+- [ ] **Phase 1:** AI warehouse assistant and shared inventory
+- [ ] Wholesale ordering
+- [ ] Retail management
+- [ ] Virtual showroom
+- [ ] Partner integrations and live shopping
 
-The order of the unchecked items is not final.
+The order of the phases after the first is proposed and may change.
 
 ## Getting started
 
